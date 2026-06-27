@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+
+# The agent's scratch folder — demo files, reset each run
+agent_workspace/
+
+# uv / virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
